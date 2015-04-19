@@ -3,7 +3,7 @@
 We generate our build files here with [CMake][cmake], which means we should be able to compile it for pretty much any OS supported by SDL 2. Let us know when you have a Mac, so we can try to get your source to build too.
 
 ### Linux
->**Requirements: gcc, cmake, SDL 2.0.3**
+>**Requirements: gcc, cmake, SDL 2.0.3, Lua 5.3**
 
 `cd leansand/build` and run `cmake ..`. This will generate the necessary Makefile(s).
 
@@ -19,7 +19,7 @@ After the Makefile is generated, you can compile the source by executing `make` 
 ### Windows
 
 ##### MinGW
->**Requirements**: [SDL 2.0.3 for MinGW][dl_sdl]. The other packages should already be installed.
+>**Requirements**: [SDL 2.0.3 for MinGW][dl_sdl], [Lua 5.3 compiled for MinGW][dl_lua]. The other packages should already be installed.
 
 1. Generate the Makefile
 
@@ -32,7 +32,7 @@ cmake -G "MinGW Makefiles" ..
 
 ##### Visual Studio
 
->**Requirements**: [SDL 2.0.3 for Visual Studio][dl_sdl]. 
+>**Requirements**: [SDL 2.0.3 for Visual Studio][dl_sdl], [[Lua 5.3 for Visual Studio|Lua 5.3.0 libraries for Visual Studio]]. 
 
 1. Generate the project files (Either for NMake or MSBuild)
 
@@ -60,3 +60,4 @@ cmake ..
 
 [cmake]: http://cmake.org/
 [dl_sdl]: https://libsdl.org/download-2.0.php
+[dl_lua]: http://www.lua.org/download.html
