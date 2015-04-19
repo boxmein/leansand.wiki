@@ -1,9 +1,9 @@
 ## Compiling guide
 
-We generate our build files here with CMake, which means we should be able to compile it for pretty much any OS supported by SDL 2. Let us know when you have a Mac, so we can try to get your source to build too.
+We generate our build files here with [CMake][cmake], which means we should be able to compile it for pretty much any OS supported by SDL 2. Let us know when you have a Mac, so we can try to get your source to build too.
 
 ### Linux
->**Requirements: gcc, cmake, SDL2**
+>**Requirements: gcc, cmake, SDL 2.0.3**
 
 `cd leansand/build` and run `cmake ..`. This will generate the necessary Makefile(s).
 
@@ -19,7 +19,7 @@ After the Makefile is generated, you can compile the source by executing `make` 
 ### Windows
 
 ##### MinGW
->**Requirements**: [SDL2 for MinGW][dlsdl]. The other packages should already be installed.
+>**Requirements**: [SDL 2.0.3 for MinGW][dl_sdl]. The other packages should already be installed.
 
 1. Generate the Makefile
 
@@ -52,4 +52,5 @@ MSBuild: `msbuild leansand.sln`
 3. Make sure that SDL2.dll ends up in your PATH or next to leansand.exe .
 4. Bask in glory as the code compiles perfectly
 
+[cmake]: http://cmake.org/
 [dl_sdl]: https://libsdl.org/download-2.0.php
