@@ -23,8 +23,10 @@ After the Makefile is generated, you can compile the source by executing `make` 
 
 1. Generate the Makefile
 
-    cd build
-    cmake -G "MinGW Makefiles" ..
+```bash
+cd build
+cmake -G "MinGW Makefiles" ..
+```
 
 ...Let us know when you get CMake's generated files to build. All of us Windows folk are getting errors using MinGW.
 
@@ -34,20 +36,24 @@ After the Makefile is generated, you can compile the source by executing `make` 
 
 1. Generate the project files (Either for NMake or MSBuild)
 
-NMake:
+**NMake:**
 
-    cd build
-    cmake -G "NMake Makefiles" ..
+```bash
+cd build
+cmake -G "NMake Makefiles" ..
+```
 
-MSBuild: 
+**MSBuild:**
 
-    cd build
-    cmake ..
+```bash
+cd build
+cmake ..
+```
 
 2. Run the build command for whichever one you generated project files for.
 
-NMake: `nmake`  
-MSBuild: `msbuild leansand.sln`
+**NMake:** `nmake`  
+**MSBuild:** `msbuild leansand.sln`
 
 3. Make sure that SDL2.dll ends up in your PATH or next to leansand.exe .
 4. Bask in glory as the code compiles perfectly
