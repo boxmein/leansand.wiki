@@ -1,9 +1,9 @@
 ## Compiling guide
 
-We generate our build files here with [CMake][cmake], which means we should be able to compile it for pretty much any OS supported by SDL 2. Let us know when you have a Mac, so we can try to get your source to build too.
+We generate our build files here with [CMake][cmake], which means we should be able to compile it for pretty much any OS supported by SDL2. Let us know when you have a Mac, so we can try to get your source to build too.
 
 ### Linux
->**Requirements: gcc, cmake, SDL 2.0.3, Lua 5.3**
+>**Requirements: gcc, cmake, SDL2, Lua 5.3**
 
 `cd leansand/build` and run `cmake ..`. This will generate the necessary Makefile(s).
 
@@ -28,7 +28,7 @@ cd build
 cmake -G "MinGW Makefiles" ..
 ```
 
-...Let us know when you get CMake's generated files to build. All of us Windows folk are getting errors using MinGW.
+... Let us know when you get CMake's generated files to build. All of us Windows folk are getting errors using MinGW.
 
 ##### Visual Studio
 
