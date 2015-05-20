@@ -22,7 +22,7 @@ In any case make sure that `SDL2.dll` and `lua53.dll` end up in your PATH or nex
 ##### MinGW
 >**Requirements**: [SDL 2.0.3 for MinGW][dl_sdl], [Lua 5.3 compiled for MinGW][dl_lua]. The other packages should already be installed.
 
-* Make sure the folder that contains `libSDL2.lib`, `libSDL2main.lib` (probably `mingw32\lib` or `mingw32\i686-w64-mingw32\lib` if you use mingw-w64) is in your `CMAKE_LIBRARY_PATH` environment variable.
+* Make sure the folder that contains `libSDL2.a`, `libSDL2main.a` (probably `mingw32\lib` or `mingw32\i686-w64-mingw32\lib` if you use mingw-w64) is in your `CMAKE_LIBRARY_PATH` environment variable.
 * Generate the Makefile:
 
 ```bash
