@@ -17,24 +17,27 @@ After the Makefile is generated, you can compile the source by executing `make` 
 
 
 ### Windows
+In any case make sure that `SDL2.dll` and `lua53.dll` end up in your PATH or next to leansand.exe.
 
 ##### MinGW
 >**Requirements**: [SDL 2.0.3 for MinGW][dl_sdl], [Lua 5.3 compiled for MinGW][dl_lua]. The other packages should already be installed.
 
-1. Generate the Makefile
+* Make sure the folder that contains `libSDL2.lib`, `libSDL2main.lib` (probably `mingw32\lib` or `mingw32\i686-w64-mingw32\lib` if you use mingw-w64) is in your `CMAKE_LIBRARY_PATH` environment variable.
+* Generate the Makefile:
 
 ```bash
 cd build
 cmake -G "MinGW Makefiles" ..
 ```
 
-... Let us know when you get CMake's generated files to build. All of us Windows folk are getting errors using MinGW.
+* Run make: `mingw32-make`
+* Hope that your environment is set up *just right* and CMake doesn't fuck up the linking again.
 
 ##### Visual Studio
 
 >**Requirements**: [SDL 2.0.3 for Visual Studio][dl_sdl], [[Lua 5.3 for Visual Studio|Lua 5.3.0 libraries for Visual Studio]]. 
 
-1. Generate the project files (Either for NMake or MSBuild)
+* Generate the project files (Either for NMake or MSBuild):
 
 **NMake:**
 
@@ -50,13 +53,12 @@ cd build
 cmake ..
 ```
 
-2. Run the build command for whichever one you generated project files for.
+*  Run the build command for whichever one you generated project files for:
 
 **NMake:** `nmake`  
 **MSBuild:** `msbuild leansand.sln`
 
-3. Make sure that SDL2.dll ends up in your PATH or next to leansand.exe .
-4. Bask in glory as the code compiles perfectly
+*  Bask in glory as the code compiles perfectly.
 
 [cmake]: http://cmake.org/
 [dl_sdl]: https://libsdl.org/download-2.0.php
